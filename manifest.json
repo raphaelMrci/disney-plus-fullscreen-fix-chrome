@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Disney+ Auto Fullscreen",
+    "version": "1.0",
+    "description": "Keeps fullscreen when Disney+ switches to the next episode",
+    "content_scripts": [
+      {
+        "matches": ["*://*.disneyplus.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
